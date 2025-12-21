@@ -72,6 +72,15 @@ function startRelayControl() {
       });
     };
   });
+const tempRef = db.ref("/temperature");
+const tempValueSpan = document.getElementById("tempValue");
+
+tempRef.on("value", (snapshot) => {
+  const temp = snapshot.val();
+  if (temp !== null) {
+    tempValueSpan.innerText = temp.toFixed(1);
+  }
+});
 
   document.getElementById("allOffBtn").onclick = () => {
     relays.forEach((relay) => {
@@ -94,3 +103,4 @@ document.getElementById("logoutBtn").onclick = () => {
       alert("Logout failed: " + error.message);
     });
 };
+
