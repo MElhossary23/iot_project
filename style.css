@@ -143,6 +143,21 @@ h1 {
     flex-wrap: wrap;
     justify-content: center;
 }
+.temperature-card {
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: white;
+}
+
+.temperature-card h2 {
+    color: #fff;
+    text-shadow: none;
+}
+
+.temp-value {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-top: 15px;
+}
 
 @media (max-width: 700px) {
     .relay-card {
@@ -155,4 +170,5 @@ h1 {
         padding: 0 10px 60px;
     }
 }
+
 
